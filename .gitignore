@@ -1,0 +1,87 @@
+# ===============================
+# Dependencies
+# ===============================
+node_modules/
+.pnp/
+.pnp.js
+
+# ===============================
+# Testing
+# ===============================
+coverage/
+
+# ===============================
+# Production
+# ===============================
+build/
+dist/
+
+# ===============================
+# Misc
+# ===============================
+.DS_Store
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# ===============================
+# Logs
+# ===============================
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# ===============================
+# IDE
+# ===============================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ===============================
+# Uploads
+# ===============================
+backend/uploads/
+!backend/uploads/.gitkeep
+
+# ===============================
+# MongoDB logs
+# ===============================
+*.log
+
+# ===============================
+# LARGE FILE EXCLUSIONS (IMPORTANT)
+# These prevent GitHub 500 errors
+# ===============================
+
+# Image folders
+fertilizer_images/
+pesticide_images/
+
+# WhatsApp images
+WhatsApp Image*
+
+# Large image formats
+*.png
+*.jpg
+*.jpeg
+*.webp
+
+# Datasets and model files
+*.csv
+*.pth
+
+# Jupyter notebooks
+*.ipynb
+.ipynb_checkpoints/
+
+# Zip files / archives
+*.zip
+
+# Temporary project files
+10 new images projct.zip
